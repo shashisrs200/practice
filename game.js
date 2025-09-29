@@ -37,6 +37,9 @@ let userChoice=prompt("Do you want to play the game? yes/no ");
 if(userChoice="yes"){
     startGame();
     userChoice=prompt("Do you want to play the game? yes/no ");
+    if(userChoice="no"){
+        return;
+    }
 }
 else{
     console.log("Thank you for playing !")
